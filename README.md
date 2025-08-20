@@ -166,6 +166,3 @@ python review_scraper.py --help
 - Rate limiting may slow down large scraping operations
 - Review availability depends on the platform's public access
 
-## License
-
-This project is created for the Pulse Coding Assignment and is intended for educational/evaluation purposes.
