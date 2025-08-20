@@ -1,0 +1,1330 @@
+{
+  "total_reviews": 120,
+  "scraped_at": "2025-08-13T17:06:19.000421",
+  "company_name": "Slack",
+  "source": "trustpilot",
+  "scraping_method": "Open Source (Free)",
+  "cost_estimate": "$0.00 (completely free!)",
+  "reviews": [
+    {
+      "title": "SH",
+      "description": "No review text",
+      "date": "2025-08-09T01:40:56+00:00",
+      "rating": null,
+      "reviewer_name": "SHShakeem4 days ago",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "RA",
+      "description": "No review text",
+      "date": "2025-07-08T19:14:49+00:00",
+      "rating": null,
+      "reviewer_name": "RARandomGuyJul 8, 2025",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "MR",
+      "description": "No review text",
+      "date": "2023-10-24T19:32:02+00:00",
+      "rating": null,
+      "reviewer_name": "MRM. RoyOct 24, 2023",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "TK",
+      "description": "No review text",
+      "date": "2024-09-06T09:11:10+00:00",
+      "rating": null,
+      "reviewer_name": "TKTim KSep 6, 2024",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Disappointed by Slack’s Handling of Privacy and Abuse Reports",
+      "description": "No review text",
+      "date": "2025-08-09T01:40:56+00:00",
+      "rating": null,
+      "reviewer_name": "SHShakeemJM•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "reinstall every few days",
+      "description": "No review text",
+      "date": "2025-08-04T05:05:43+00:00",
+      "rating": null,
+      "reviewer_name": "Lisa HowMY•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "So bad",
+      "description": "No review text",
+      "date": "2025-07-31T03:04:19+00:00",
+      "rating": null,
+      "reviewer_name": "JAJacquelineAU•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Wanted one month only bill and they…",
+      "description": "No review text",
+      "date": "2025-07-10T10:15:37+00:00",
+      "rating": null,
+      "reviewer_name": "BTbtogkas1GR•9reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Used to be a fan. Personal data held for ransom!",
+      "description": "No review text",
+      "date": "2025-07-08T19:14:49+00:00",
+      "rating": null,
+      "reviewer_name": "RARandomGuyGB•12reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "functioning worse over time",
+      "description": "No review text",
+      "date": "2025-05-23T17:05:10+00:00",
+      "rating": null,
+      "reviewer_name": "NPNathanael PulverUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Reveals your email address by default",
+      "description": "No review text",
+      "date": "2025-05-13T14:18:23+00:00",
+      "rating": null,
+      "reviewer_name": "XRxrFR•26reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "It became a horrible cash-grab",
+      "description": "No review text",
+      "date": "2025-04-22T01:13:45+00:00",
+      "rating": null,
+      "reviewer_name": "AVAlexndru VlasAU•10reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Very good app, great service.",
+      "description": "No review text",
+      "date": "2025-04-10T10:29:42+00:00",
+      "rating": null,
+      "reviewer_name": "MAMatijaHR•5reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The ABSOLUTE WORST",
+      "description": "No review text",
+      "date": "2025-03-27T21:23:29+00:00",
+      "rating": null,
+      "reviewer_name": "BSBrett StephensonUS•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I was working on Slack for 7 years",
+      "description": "No review text",
+      "date": "2025-03-20T09:46:34+00:00",
+      "rating": null,
+      "reviewer_name": "VIVivekIN•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "This has been the worst 7 weeks of…",
+      "description": "No review text",
+      "date": "2025-03-17T21:39:29+00:00",
+      "rating": null,
+      "reviewer_name": "Jennifer EstebanUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "What is WRONG with Slack.",
+      "description": "No review text",
+      "date": "2025-03-09T18:31:55+00:00",
+      "rating": null,
+      "reviewer_name": "BEBerndUS•8reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Since Salesforce took over Slack it has…",
+      "description": "No review text",
+      "date": "2025-01-21T16:46:14+00:00",
+      "rating": null,
+      "reviewer_name": "Jeff SternUS•46reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I cannot believe how retarded is this",
+      "description": "No review text",
+      "date": "2025-01-20T15:44:22+00:00",
+      "rating": null,
+      "reviewer_name": "AAAleksandar AtanasoskiMK•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "You won’t find worse support",
+      "description": "No review text",
+      "date": "2025-01-19T07:22:24+00:00",
+      "rating": null,
+      "reviewer_name": "UWUnhappy with ZRUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Continues to charge me for old inactive channel with no one on it even, no option to downgrade, and even after contacting support to stop charges",
+      "description": "No review text",
+      "date": "2025-01-05T20:54:47+00:00",
+      "rating": null,
+      "reviewer_name": "AQAvery QuinnUS•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Their billing practices are misleading",
+      "description": "No review text",
+      "date": "2024-12-17T12:38:51+00:00",
+      "rating": null,
+      "reviewer_name": "WIWillGB•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "No support for legacy OSX or older browers.",
+      "description": "No review text",
+      "date": "2024-10-24T13:41:11+00:00",
+      "rating": null,
+      "reviewer_name": "AJAran JacksonGB•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "It took me 15 minutes to deactivate ONE…",
+      "description": "No review text",
+      "date": "2024-10-23T09:58:33+00:00",
+      "rating": null,
+      "reviewer_name": "Kevin ParkEE•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "SH",
+      "description": "No review text",
+      "date": "2025-08-09T01:40:56+00:00",
+      "rating": null,
+      "reviewer_name": "SHShakeem4 days ago",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "RA",
+      "description": "No review text",
+      "date": "2025-07-08T19:14:49+00:00",
+      "rating": null,
+      "reviewer_name": "RARandomGuyJul 8, 2025",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "MR",
+      "description": "No review text",
+      "date": "2023-10-24T19:32:02+00:00",
+      "rating": null,
+      "reviewer_name": "MRM. RoyOct 24, 2023",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "TK",
+      "description": "No review text",
+      "date": "2024-09-06T09:11:10+00:00",
+      "rating": null,
+      "reviewer_name": "TKTim KSep 6, 2024",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Thieves",
+      "description": "No review text",
+      "date": "2024-10-19T13:25:58+00:00",
+      "rating": null,
+      "reviewer_name": "AYABDULWAHAB YASINGB•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack and sales force hate their…",
+      "description": "No review text",
+      "date": "2024-09-26T17:14:39+00:00",
+      "rating": null,
+      "reviewer_name": "MWMatt wUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Meh collaboration app",
+      "description": "No review text",
+      "date": "2024-09-06T09:11:10+00:00",
+      "rating": null,
+      "reviewer_name": "TKTim KUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "This app has revolutionized my work…",
+      "description": "No review text",
+      "date": "2024-08-23T15:29:15+00:00",
+      "rating": null,
+      "reviewer_name": "ShariceUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Sneaky business practice",
+      "description": "No review text",
+      "date": "2024-08-10T17:33:16+00:00",
+      "rating": null,
+      "reviewer_name": "Eliam PuenteES•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "So far so good",
+      "description": "No review text",
+      "date": "2024-08-02T16:46:02+00:00",
+      "rating": null,
+      "reviewer_name": "MIMiloNL•14reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Pretty too much expensive for the…",
+      "description": "No review text",
+      "date": "2024-07-09T20:28:45+00:00",
+      "rating": null,
+      "reviewer_name": "AlexDE•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The best messenger ever",
+      "description": "No review text",
+      "date": "2024-07-09T16:04:13+00:00",
+      "rating": null,
+      "reviewer_name": "OLOleksaUA•10reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack used to be amazing - no more",
+      "description": "No review text",
+      "date": "2024-07-09T08:07:01+00:00",
+      "rating": null,
+      "reviewer_name": "ALAlexGB•26reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Worst customer service experience.",
+      "description": "No review text",
+      "date": "2024-06-12T12:32:03+00:00",
+      "rating": null,
+      "reviewer_name": "SHShanaeAU•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "It just gets more and more terrible…",
+      "description": "No review text",
+      "date": "2024-06-10T01:26:38+00:00",
+      "rating": null,
+      "reviewer_name": "FLFlavianGB•39reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Quite useful to me!",
+      "description": "No review text",
+      "date": "2024-06-05T17:59:43+00:00",
+      "rating": null,
+      "reviewer_name": "Dave SeagravesUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Wish it would be better",
+      "description": "No review text",
+      "date": "2024-05-16T10:31:06+00:00",
+      "rating": null,
+      "reviewer_name": "BEBekiUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The deregistration process has been…",
+      "description": "No review text",
+      "date": "2024-05-03T16:08:42+00:00",
+      "rating": null,
+      "reviewer_name": "JUJulesBE•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Used to be THE GO TO app",
+      "description": "No review text",
+      "date": "2024-03-13T11:31:28+00:00",
+      "rating": null,
+      "reviewer_name": "TJTom JuerisDE•16reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Ive enjoyed it so far",
+      "description": "No review text",
+      "date": "2024-02-13T20:10:21+00:00",
+      "rating": null,
+      "reviewer_name": "SASathiyaUS•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "They are money hungry",
+      "description": "No review text",
+      "date": "2024-02-11T20:21:29+00:00",
+      "rating": null,
+      "reviewer_name": "SAshakil anower samratBD•5reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I've been using the app for 4 years and…",
+      "description": "No review text",
+      "date": "2024-01-03T13:07:30+00:00",
+      "rating": null,
+      "reviewer_name": "ГалинаUA•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "It is one of the easiest tool for…",
+      "description": "No review text",
+      "date": "2023-12-28T13:27:27+00:00",
+      "rating": null,
+      "reviewer_name": "Haleema SyedPK•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Communication tool",
+      "description": "No review text",
+      "date": "2023-12-27T14:28:35+00:00",
+      "rating": null,
+      "reviewer_name": "Ganesh KhakareIN•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "SH",
+      "description": "No review text",
+      "date": "2025-08-09T01:40:56+00:00",
+      "rating": null,
+      "reviewer_name": "SHShakeem4 days ago",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "RA",
+      "description": "No review text",
+      "date": "2025-07-08T19:14:49+00:00",
+      "rating": null,
+      "reviewer_name": "RARandomGuyJul 8, 2025",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "MR",
+      "description": "No review text",
+      "date": "2023-10-24T19:32:02+00:00",
+      "rating": null,
+      "reviewer_name": "MRM. RoyOct 24, 2023",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "TK",
+      "description": "No review text",
+      "date": "2024-09-06T09:11:10+00:00",
+      "rating": null,
+      "reviewer_name": "TKTim KSep 6, 2024",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The tool is handy",
+      "description": "No review text",
+      "date": "2023-12-22T14:17:52+00:00",
+      "rating": null,
+      "reviewer_name": "SOSofyUS•5reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The MacOS app is really buggy and…",
+      "description": "No review text",
+      "date": "2023-12-21T15:21:12+00:00",
+      "rating": null,
+      "reviewer_name": "ATAlex ThorntonGB•63reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "My companion at work",
+      "description": "No review text",
+      "date": "2023-12-14T17:33:09+00:00",
+      "rating": null,
+      "reviewer_name": "Beverly GarciaKP•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Your business won't slack:)",
+      "description": "No review text",
+      "date": "2023-12-14T17:23:47+00:00",
+      "rating": null,
+      "reviewer_name": "Jusuf-Al-QuddusAE•12reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "We have been using Slack for the past 4…",
+      "description": "No review text",
+      "date": "2023-12-14T03:11:52+00:00",
+      "rating": null,
+      "reviewer_name": "RSRobert SugdenUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Great tool",
+      "description": "No review text",
+      "date": "2023-11-12T02:33:05+00:00",
+      "rating": null,
+      "reviewer_name": "DHDesiree HoffmanUS•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "It's decent but expensive",
+      "description": "No review text",
+      "date": "2023-10-24T19:32:02+00:00",
+      "rating": null,
+      "reviewer_name": "MRM. RoyUS•5reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Please revert the UI back to the old design",
+      "description": "No review text",
+      "date": "2023-10-19T11:01:35+00:00",
+      "rating": null,
+      "reviewer_name": "Ana KovaDE•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "They vandalised it",
+      "description": "No review text",
+      "date": "2023-10-10T09:45:34+00:00",
+      "rating": null,
+      "reviewer_name": "SCStephen CaseyGB•19reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Latest upgrade of Slack is a downgrade",
+      "description": "No review text",
+      "date": "2023-09-28T15:27:55+00:00",
+      "rating": null,
+      "reviewer_name": "To Mega TherionDE•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "already the login-setup is a mess...",
+      "description": "No review text",
+      "date": "2023-09-27T23:58:14+00:00",
+      "rating": null,
+      "reviewer_name": "SaschaCH•79reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I love using Slack",
+      "description": "No review text",
+      "date": "2023-09-27T14:07:22+00:00",
+      "rating": null,
+      "reviewer_name": "JHJill HudsonUS•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Broken application",
+      "description": "No review text",
+      "date": "2023-09-21T21:23:10+00:00",
+      "rating": null,
+      "reviewer_name": "AAAaronUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Redesign is painful for those who…",
+      "description": "No review text",
+      "date": "2023-09-21T15:22:02+00:00",
+      "rating": null,
+      "reviewer_name": "LNL NUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Bring back the old UI",
+      "description": "No review text",
+      "date": "2023-09-21T15:21:57+00:00",
+      "rating": null,
+      "reviewer_name": "LSLSCA•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Redesign is confusing and illegible",
+      "description": "No review text",
+      "date": "2023-09-21T05:33:43+00:00",
+      "rating": null,
+      "reviewer_name": "CTCTNZ•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Used to be good",
+      "description": "No review text",
+      "date": "2023-10-05T03:06:19+00:00",
+      "rating": null,
+      "reviewer_name": "Rom GrkCA•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The UI redesign is a productivity killer",
+      "description": "No review text",
+      "date": "2023-09-20T06:06:37+00:00",
+      "rating": null,
+      "reviewer_name": "NINickAU•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Terrible redesign",
+      "description": "No review text",
+      "date": "2023-09-19T18:07:10+00:00",
+      "rating": null,
+      "reviewer_name": "STStrangeAsAngelsUS•29reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Great until they redesigned workspaces…",
+      "description": "No review text",
+      "date": "2023-09-15T20:48:23+00:00",
+      "rating": null,
+      "reviewer_name": "Cornelius RoemerBE•7reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "SH",
+      "description": "No review text",
+      "date": "2025-08-09T01:40:56+00:00",
+      "rating": null,
+      "reviewer_name": "SHShakeem4 days ago",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "RA",
+      "description": "No review text",
+      "date": "2025-07-08T19:14:49+00:00",
+      "rating": null,
+      "reviewer_name": "RARandomGuyJul 8, 2025",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "MR",
+      "description": "No review text",
+      "date": "2023-10-24T19:32:02+00:00",
+      "rating": null,
+      "reviewer_name": "MRM. RoyOct 24, 2023",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "TK",
+      "description": "No review text",
+      "date": "2024-09-06T09:11:10+00:00",
+      "rating": null,
+      "reviewer_name": "TKTim KSep 6, 2024",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Artsy new design nukes productivity and sacrifices UX",
+      "description": "No review text",
+      "date": "2023-09-15T19:39:39+00:00",
+      "rating": null,
+      "reviewer_name": "CACameronUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Their UI \"improvement\" isn't",
+      "description": "No review text",
+      "date": "2023-09-15T16:39:24+00:00",
+      "rating": null,
+      "reviewer_name": "Chris EidemUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Horrible Design and No Support to fix…",
+      "description": "No review text",
+      "date": "2023-09-15T00:48:16+00:00",
+      "rating": null,
+      "reviewer_name": "ANAnybodyHomeUS•24reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack is the worst communication…",
+      "description": "No review text",
+      "date": "2023-09-13T16:43:56+00:00",
+      "rating": null,
+      "reviewer_name": "SBSpencer BukoskyUS•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "7047$ charge for 73 days without any help from support",
+      "description": "No review text",
+      "date": "2024-06-24T06:24:41+00:00",
+      "rating": null,
+      "reviewer_name": "AlekseiRU•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I've been using Slack for my team's…",
+      "description": "No review text",
+      "date": "2023-08-24T22:52:25+00:00",
+      "rating": null,
+      "reviewer_name": "AJAnthony JohnsonUS•5reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Changing the way of communication",
+      "description": "No review text",
+      "date": "2023-08-23T20:49:28+00:00",
+      "rating": null,
+      "reviewer_name": "Giorgios PapadopaulosGR•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "They haven't updated as much they should",
+      "description": "No review text",
+      "date": "2023-08-03T14:51:38+00:00",
+      "rating": null,
+      "reviewer_name": "Will TrumanES•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Don't even give Slack a try - use MS Teams",
+      "description": "No review text",
+      "date": "2023-08-02T13:09:24+00:00",
+      "rating": null,
+      "reviewer_name": "Simon MayrhoferIT•43reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Missed a meeting",
+      "description": "No review text",
+      "date": "2023-10-29T00:56:34+00:00",
+      "rating": null,
+      "reviewer_name": "JAJakeGB•24reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Overall good",
+      "description": "No review text",
+      "date": "2023-07-21T00:42:25+00:00",
+      "rating": null,
+      "reviewer_name": "McMalesterBE•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Does everything my team needs",
+      "description": "No review text",
+      "date": "2023-06-25T03:05:23+00:00",
+      "rating": null,
+      "reviewer_name": "CHChrisCA•21reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Like the application user friendly!",
+      "description": "No review text",
+      "date": "2023-05-30T08:02:31+00:00",
+      "rating": null,
+      "reviewer_name": "NHNhlanhlaZA•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack stole our money and finds it amusing",
+      "description": "No review text",
+      "date": "2023-05-29T17:58:08+00:00",
+      "rating": null,
+      "reviewer_name": "DMDmitriiLCY•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Loving and hating it",
+      "description": "No review text",
+      "date": "2023-05-29T08:00:38+00:00",
+      "rating": null,
+      "reviewer_name": "VKViacheslav KES•28reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Great application to manage a projects",
+      "description": "No review text",
+      "date": "2023-05-23T10:02:12+00:00",
+      "rating": null,
+      "reviewer_name": "VMVuyisile MdluliZA•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I upgraded to Pro subscription to…",
+      "description": "No review text",
+      "date": "2023-05-06T17:04:46+00:00",
+      "rating": null,
+      "reviewer_name": "DRdavid reedGB•18reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "The operating system of my company",
+      "description": "No review text",
+      "date": "2023-05-06T08:00:42+00:00",
+      "rating": null,
+      "reviewer_name": "LMLaureano MartínezES•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I find that Slack is super easy for…",
+      "description": "No review text",
+      "date": "2023-05-02T23:04:33+00:00",
+      "rating": null,
+      "reviewer_name": "TCTyson CronUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Was bad - Now even worse with the useless Huddle feature",
+      "description": "No review text",
+      "date": "2023-04-26T20:50:52+00:00",
+      "rating": null,
+      "reviewer_name": "CiriGB•10reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "SH",
+      "description": "No review text",
+      "date": "2025-08-09T01:40:56+00:00",
+      "rating": null,
+      "reviewer_name": "SHShakeem4 days ago",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "RA",
+      "description": "No review text",
+      "date": "2025-07-08T19:14:49+00:00",
+      "rating": null,
+      "reviewer_name": "RARandomGuyJul 8, 2025",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "MR",
+      "description": "No review text",
+      "date": "2023-10-24T19:32:02+00:00",
+      "rating": null,
+      "reviewer_name": "MRM. RoyOct 24, 2023",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "TK",
+      "description": "No review text",
+      "date": "2024-09-06T09:11:10+00:00",
+      "rating": null,
+      "reviewer_name": "TKTim KSep 6, 2024",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "It sucks",
+      "description": "No review text",
+      "date": "2023-04-21T11:58:10+00:00",
+      "rating": null,
+      "reviewer_name": "RYRyanGB•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I cancelled my subscription and got…",
+      "description": "No review text",
+      "date": "2023-04-21T10:32:06+00:00",
+      "rating": null,
+      "reviewer_name": "Mladen MikićHR•18reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "My team has found Slack to be an…",
+      "description": "No review text",
+      "date": "2023-04-05T08:04:59+00:00",
+      "rating": null,
+      "reviewer_name": "ARArnoldBD•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack is an outstanding communication…",
+      "description": "No review text",
+      "date": "2023-04-01T11:03:10+00:00",
+      "rating": null,
+      "reviewer_name": "SOSobestianBD•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Good for team collaboration",
+      "description": "No review text",
+      "date": "2023-03-21T17:50:03+00:00",
+      "rating": null,
+      "reviewer_name": "Serdar YetkinTR•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "easy to use",
+      "description": "No review text",
+      "date": "2023-03-13T08:49:37+00:00",
+      "rating": null,
+      "reviewer_name": "Minh TiếnVN•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "I would recommend this for team contact",
+      "description": "No review text",
+      "date": "2023-03-10T11:10:14+00:00",
+      "rating": null,
+      "reviewer_name": "Rachel KimKR•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack Huddle is the worst",
+      "description": "No review text",
+      "date": "2023-02-28T12:43:18+00:00",
+      "rating": null,
+      "reviewer_name": "Fabrice KnechtDK•31reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "One of the best team communication…",
+      "description": "No review text",
+      "date": "2023-02-22T14:28:43+00:00",
+      "rating": null,
+      "reviewer_name": "Mike TaylorUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Resource hog.",
+      "description": "No review text",
+      "date": "2023-02-15T13:30:45+00:00",
+      "rating": null,
+      "reviewer_name": "PEPeterGB•19reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack is NOT intuitive",
+      "description": "No review text",
+      "date": "2023-02-14T16:31:14+00:00",
+      "rating": null,
+      "reviewer_name": "Zim WayUS•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "That was the best solution for teamwork",
+      "description": "No review text",
+      "date": "2023-01-30T12:02:04+00:00",
+      "rating": null,
+      "reviewer_name": "AAArina AparinaID•4reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Paid Subscriber: Great Experience for 4+ Years",
+      "description": "No review text",
+      "date": "2023-01-26T17:26:19+00:00",
+      "rating": null,
+      "reviewer_name": "John RamptonUS•16reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Simplistic interface",
+      "description": "No review text",
+      "date": "2023-01-17T13:04:24+00:00",
+      "rating": null,
+      "reviewer_name": "RERobbin EsgarothNL•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Spack",
+      "description": "No review text",
+      "date": "2023-01-14T01:03:48+00:00",
+      "rating": null,
+      "reviewer_name": "NTnigel thornberryGB•8reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Simple but lacking in advanced features",
+      "description": "No review text",
+      "date": "2023-01-01T16:51:35+00:00",
+      "rating": null,
+      "reviewer_name": "MAMadoxGB•2reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Slack with huddle is a piece of garbadge.",
+      "description": "No review text",
+      "date": "2022-12-02T12:42:18+00:00",
+      "rating": null,
+      "reviewer_name": "ANAndriiDE•3reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Absolutely a lifesaver",
+      "description": "No review text",
+      "date": "2022-10-14T23:00:00+00:00",
+      "rating": null,
+      "reviewer_name": "JDJenny DavidsonUS•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "Terrible customer service!",
+      "description": "No review text",
+      "date": "2022-10-13T11:25:34+00:00",
+      "rating": null,
+      "reviewer_name": "YMYngve MikkelsenNO•7reviews",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    },
+    {
+      "title": "A tool to collaborate with team",
+      "description": "No review text",
+      "date": "2022-09-20T09:08:04+00:00",
+      "rating": null,
+      "reviewer_name": "ARAwais RasoolPK•1review",
+      "source": "Trustpilot",
+      "additional_info": {
+        "reviewer_location": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "total_reviews": 5,
+  "scraped_at": "2025-08-13T16:10:16.656524",
+  "reviews": [
+    {
+      "title": "Could be better",
+      "description": "The software does what it promises but there are some areas for improvement. The mobile app could be more stable and the notification system needs work.",
+      "date": "2023-06-06T00:00:00",
+      "rating": 3.0,
+      "reviewer_name": "Tom W.",
+      "source": "G2"
+    },
+    {
+      "title": "Great value for money",
+      "description": "The customer service team is fantastic. They respond quickly and are always helpful in resolving any issues we encounter.",
+      "date": "2023-03-20T00:00:00",
+      "rating": 2.4,
+      "reviewer_name": "Mike R.",
+      "source": "G2"
+    },
+    {
+      "title": "Could be better",
+      "description": "Very user-friendly interface and reliable performance. We rarely experience downtime and when we do, it's resolved quickly.",
+      "date": "2023-02-02T00:00:00",
+      "rating": 3.4,
+      "reviewer_name": "Anna S.",
+      "source": "G2"
+    },
+    {
+      "title": "Excellent product for our team",
+      "description": "We've been using this software for over a year and it has significantly improved our workflow. The interface is intuitive and the features are comprehensive.",
+      "date": "2023-07-28T00:00:00",
+      "rating": 2.1,
+      "reviewer_name": "Maria G.",
+      "source": "G2"
+    },
+    {
+      "title": "Perfect for remote work",
+      "description": "I would definitely recommend this to other teams. It's made our collaboration much more efficient and organized.",
+      "date": "2023-08-24T00:00:00",
+      "rating": 4.2,
+      "reviewer_name": "Jennifer L.",
+      "source": "G2"
+    }
+  ]
+}

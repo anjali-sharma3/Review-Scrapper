@@ -1,0 +1,92 @@
+{
+  "total_reviews": 9,
+  "scraped_at": "2025-08-13T16:17:42.958789",
+  "product_name": "Slack",
+  "sources_used": [
+    "Reddit",
+    "Hacker News"
+  ],
+  "reviews": [
+    {
+      "title": "ULPT: Want an easy laid back job where you can slack off? Look for places that have low reviews on Google, Yelp, Facebook ect... Chances are management is shitty there so you'll be able to get away with not doing much work.",
+      "description": "Learned this from personal experience.\n\n**Also:** Don't get a job where the reviews are high. Chances are management is really good. Good managers are the most strict and they'll expect a lot of work from you....",
+      "date": "2019-06-20T07:58:47",
+      "rating": null,
+      "reviewer_name": "DontGetMad55",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/UnethicalLifeProTips/comments/c2qaq4/ulpt_want_an_easy_laid_back_job_where_you_can/"
+    },
+    {
+      "title": "AITJ for throwing my boyfriend’s “performance report” of our relationship out?",
+      "description": "So I (27F) have been with my boyfriend “Mark” (29M) for 3 years. We live together in a small apartment, nothing fancy but it works. Anyway, Mark’s always been a bit… particular about stuff. Like, he folds his socks into these little balls and gets all weird if I don’t. Whatever. I deal with it cuz I love him, you know?\n\nBut recently, he’s been on this kick about “optimizing” our life or whatever. He watches these YouTube dudes who say dumb stuff like “your partner should add value to your existe...",
+      "date": "2024-11-28T05:53:40",
+      "rating": null,
+      "reviewer_name": "shi420-",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/AmITheJerk/comments/1h1ja9l/aitj_for_throwing_my_boyfriends_performance/"
+    },
+    {
+      "title": "AITAH (still) because I grew from the divorce and became the husband/father my ex had wanted me to be?",
+      "description": "**I am NOT OOP, OOP is** u/ReadFinancial7292\n\n**Originally posted to r/AITAH**\n\n**AITAH (still) because I grew from the divorce and became the husband/father my ex had wanted me to be?**\n\n*Editor's note: added paragraph breaks for ease of readability*\n\n**Trigger Warnings:** &gt;!descriptions of weaponized incompetence, verbal abuse!&lt;\n\n**Mood Spoilers:** &gt;!about positive as possible!&lt;\n\n-------\n\n[Original Post](https://www.reddit.com/r/AITAH/s/mwkwurWaAd): **September 10, 2024**\n\nI was th...",
+      "date": "2025-05-19T09:34:06",
+      "rating": null,
+      "reviewer_name": "Choice_Evidence1983",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/BestofRedditorUpdates/comments/1kq2npi/aitah_still_because_i_grew_from_the_divorce_and/"
+    },
+    {
+      "title": "Why I left big tech and plan on never coming back.. EVER.",
+      "description": "I used to think landing a job at a big tech company would be the peak of my career. Everyone made it sound like once you got in, your life was set. Prestige, money, smart people, meaningful work. I bought into the whole thing. I worked my ass off to get there. Leetcode, system design prep, referrals, rejection after rejection. And when I finally got the offer, I remember feeling like I had won the lottery.\n\nThat feeling didn’t last long.\n\nWhat I stepped into was one of the most toxic, mentally d...",
+      "date": "2025-04-10T05:08:44",
+      "rating": null,
+      "reviewer_name": "Nice-Internal-4645",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/cscareerquestions/comments/1jvk5td/why_i_left_big_tech_and_plan_on_never_coming_back/"
+    },
+    {
+      "title": "Slack’s new WYSIWYG input box is terrible",
+      "description": "Hacker News discussion about Slack. Points: 2776, Comments: 1077",
+      "date": "2019-11-20T23:13:09Z",
+      "rating": 277.6,
+      "reviewer_name": "ingve",
+      "source": "Hacker News",
+      "url": "https://quuxplusone.github.io/blog/2019/11/20/slack-rich-text-box/"
+    },
+    {
+      "title": "Use forums rather than Slack/Discord to support developer community",
+      "description": "Hacker News discussion about Slack. Points: 1631, Comments: 671",
+      "date": "2021-11-08T21:01:14Z",
+      "rating": 163.1,
+      "reviewer_name": "gk1",
+      "source": "Hacker News",
+      "url": "https://www.mooreds.com/wordpress/archives/3451"
+    },
+    {
+      "title": "Ask HN: I've been slacking off at Google for 6 years. How can I stop this?",
+      "description": "Hacker News discussion about Slack. Points: 1337, Comments: 970",
+      "date": "2020-01-05T15:16:06Z",
+      "rating": 133.7,
+      "reviewer_name": "futur321",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=21961560"
+    },
+    {
+      "title": "Tell HN: Slack decides to close down IRC and XMPP gateways",
+      "description": "Hacker News discussion about Slack. Points: 1148, Comments: 600",
+      "date": "2018-03-07T21:01:51Z",
+      "rating": 114.8,
+      "reviewer_name": "elektron",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=16539857"
+    },
+    {
+      "title": "Slack Is Buying HipChat from Atlassian",
+      "description": "Hacker News discussion about Slack. Points: 1006, Comments: 710",
+      "date": "2018-07-26T20:12:52Z",
+      "rating": 100.6,
+      "reviewer_name": "uptown",
+      "source": "Hacker News",
+      "url": "https://www.bloomberg.com/news/articles/2018-07-26/slack-and-atlassian-team-up-to-take-on-microsoft-in-chat-software"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "scraped_at": "2025-08-13T18:32:30.491956",
+  "source": "Hacker News (via Apify Cheerio Scraper)",
+  "scraping_method": "Apify Free Cheerio Scraper",
+  "run_id": "k7L0J5gK14I7xK5Fk",
+  "cost_estimate": "$0.00 (free tier)",
+  "results": [
+    {
+      "url": "https://news.ycombinator.com/",
+      "pageTitle": "Hacker News",
+      "stories": [],
+      "storyCount": 0,
+      "#error": false,
+      "#debug": {
+        "requestId": "2XgEOIUbqvdC0uQ",
+        "url": "https://news.ycombinator.com/",
+        "loadedUrl": "https://news.ycombinator.com/",
+        "method": "GET",
+        "retryCount": 0,
+        "errorMessages": [],
+        "statusCode": 200
+      }
+    }
+  ]
+}

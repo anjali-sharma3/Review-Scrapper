@@ -1,0 +1,35 @@
+{
+  "total_reviews": 3,
+  "scraped_at": "2025-08-13T16:24:43.582707",
+  "company_name": "Slack",
+  "source_requested": "all",
+  "sources_used": [
+    "Reddit"
+  ],
+  "reviews": [
+    {
+      "title": "AITJ for throwing my boyfriend’s “performance report” of our relationship out?",
+      "description": "So I (27F) have been with my boyfriend “Mark” (29M) for 3 years. We live together in a small apartment, nothing fancy but it works. Anyway, Mark’s always been a bit… particular about stuff. Like, he folds his socks into these little balls and gets all weird if I don’t. Whatever. I deal with it cuz I love him, you know?\n\nBut recently, he’s been on this kick about “optimizing” our life or whatever. He watches these YouTube dudes who say dumb stuff like “your partner should add value to your existe...",
+      "date": "2024-11-28T05:53:40",
+      "rating": null,
+      "reviewer_name": "shi420-",
+      "source": "Reddit"
+    },
+    {
+      "title": "Help me decide what to say in the review? Can’t tell how much slack to cut for an exceptional circumstance ",
+      "description": "So we just got back from a 2 week trip and I know what to say about the pros, but this dude helped himself to a LOT of beer and liquor without asking or giving a heads up? Thankfully we had everything really nice  stashed somewhere else but I mean, I’d want to know to hide your booze! But I want to be sympathetic bc like he was in the house when the power was out bc of Beryl and that can be hard (esp bc other context clues suggest a drinking problem) so do I just give him the benefit of the doub...",
+      "date": "2024-07-18T06:53:21",
+      "rating": null,
+      "reviewer_name": "catalinalam",
+      "source": "Reddit"
+    },
+    {
+      "title": "How I gutted my HOA",
+      "description": "This is the story of how I completely changed out my community's HOA board and foreclosed on one of their houses after they disrespected me.\n\nTL;DR\n\nI got fined for ridiculous things by my HOA and got ticked off and decided to get on to the board. I then spent a year removing all members of the board I joined and replacing them with people that were pro-small HOA. I have since helped reduce policies and tried to make the community better for everyone.\n\n**Backstory**\n\nA few years ago, I bought my...",
+      "date": "2023-01-19T01:18:42",
+      "rating": null,
+      "reviewer_name": "chilldude890",
+      "source": "Reddit"
+    }
+  ]
+}

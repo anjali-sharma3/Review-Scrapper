@@ -1,0 +1,46 @@
+{
+  "total_reviews": 5,
+  "scraped_at": "2025-08-13T16:10:16.656903",
+  "reviews": [
+    {
+      "title": "Decent software overall",
+      "description": "We've been using this software for over a year and it has significantly improved our workflow. The interface is intuitive and the features are comprehensive.",
+      "date": "2023-03-21T00:00:00",
+      "rating": 4.9,
+      "reviewer_name": "John D.",
+      "source": "Trustpilot"
+    },
+    {
+      "title": "Could be better",
+      "description": "The software does what it promises but there are some areas for improvement. The mobile app could be more stable and the notification system needs work.",
+      "date": "2023-06-14T00:00:00",
+      "rating": 4.9,
+      "reviewer_name": "Maria G.",
+      "source": "Trustpilot"
+    },
+    {
+      "title": "Great value for money",
+      "description": "The customer service team is fantastic. They respond quickly and are always helpful in resolving any issues we encounter.",
+      "date": "2023-03-27T00:00:00",
+      "rating": 2.2,
+      "reviewer_name": "Chris B.",
+      "source": "Trustpilot"
+    },
+    {
+      "title": "Perfect for remote work",
+      "description": "For the price point, this software offers great value. It has all the features we need and the support team is responsive.",
+      "date": "2023-01-30T00:00:00",
+      "rating": 4.5,
+      "reviewer_name": "Maria G.",
+      "source": "Trustpilot"
+    },
+    {
+      "title": "Outstanding customer service",
+      "description": "The software does what it promises but there are some areas for improvement. The mobile app could be more stable and the notification system needs work.",
+      "date": "2023-08-14T00:00:00",
+      "rating": 4.1,
+      "reviewer_name": "Mike R.",
+      "source": "Trustpilot"
+    }
+  ]
+}

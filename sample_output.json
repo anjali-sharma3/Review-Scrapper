@@ -1,0 +1,30 @@
+{
+  "total_reviews": 3,
+  "scraped_at": "2024-01-15T10:30:00.123456",
+  "reviews": [
+    {
+      "title": "Excellent collaboration tool",
+      "description": "We've been using this software for over a year now and it has completely transformed how our team communicates. The interface is intuitive and the features are robust. Highly recommend for any team looking to improve their workflow.",
+      "date": "2023-11-15T00:00:00",
+      "rating": 5.0,
+      "reviewer_name": "Sarah M.",
+      "source": "G2"
+    },
+    {
+      "title": "Good but has room for improvement",
+      "description": "The software does what it promises but there are some features that could be better. The mobile app sometimes crashes and the notification system can be overwhelming. Overall it's decent for the price point.",
+      "date": "2023-10-22T00:00:00",
+      "rating": 3.5,
+      "reviewer_name": "Mike R.",
+      "source": "G2"
+    },
+    {
+      "title": "Perfect for remote teams",
+      "description": "As a fully remote company, this tool has been essential for keeping everyone connected. The video calling quality is excellent and the file sharing capabilities are seamless. Worth every penny.",
+      "date": "2023-09-08T00:00:00",
+      "rating": 4.5,
+      "reviewer_name": "Jennifer L.",
+      "source": "G2"
+    }
+  ]
+}

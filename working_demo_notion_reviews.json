@@ -1,0 +1,101 @@
+{
+  "total_reviews": 10,
+  "scraped_at": "2025-08-13T16:17:52.144202",
+  "product_name": "Notion",
+  "sources_used": [
+    "Reddit",
+    "Hacker News"
+  ],
+  "reviews": [
+    {
+      "title": "is my parents’ advice destroying my job search?",
+      "description": "**is my parents’ advice destroying my job search?**\n\n**Originally posted to Ask A Manager**\n\n[Original Post](https://www.askamanager.org/2011/07/is-my-parents-advice-destroying-my-job-search.html)  **July 16, 2011**\n\nSince I came home from my first year of college in May, I’ve been looking for a new job to no success. I haven’t even gotten so far as to be interviewed, despite having been on a job hunt since May. Finally, in mid-July, I’m getting a glimmer of hope! The bakery department at the su...",
+      "date": "2025-06-11T09:32:01",
+      "rating": null,
+      "reviewer_name": "Direct-Caterpillar77",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/BestofRedditorUpdates/comments/1l8j6up/is_my_parents_advice_destroying_my_job_search/"
+    },
+    {
+      "title": "'Jurassic World Rebirth' Review Thread",
+      "description": "[Rotten Tomatoes](https://www.rottentomatoes.com/m/jurassic_world_rebirth): 54% (100 reviews) with 6.00 in average rating\n\n[Metacritic](https://www.metacritic.com/movie/jurassic-world-rebirth/): 53/100 (38 critics)\n\nAs with other movies, the scores are set to change as time passes. Meanwhile, I'll post some short reviews on the movie. It's structured like this: **quote first, source second.** Beware, some contain spoilers.\n\n&gt; The blend of physical locations with sets and digital imagery is se...",
+      "date": "2025-06-30T21:30:13",
+      "rating": null,
+      "reviewer_name": "SanderSo47",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/movies/comments/1lobb20/jurassic_world_rebirth_review_thread/"
+    },
+    {
+      "title": "Comprehensive list of all of Ethen Klein's most controversial, outrageous and vile moments",
+      "description": "Just want to first and foremost thank u/rabidfusion for putting this together - I saw their comments a couple days ago and my jaw was on the floor. I was hoping we'd get a post of this but I didn't see one so I figured I'd post it:\n\nEthan being sexual about kids\n\n[https://youtu.be/l3vnk7saOoY?si=URNqXClw9yEFScEg](https://youtu.be/l3vnk7saOoY?si=URNqXClw9yEFScEg)\n\nEthan tricking his disabled friend to talk dirty\n\n[https://www.reddit.com/r/h3snark/s/14jk1L1PBR](https://www.reddit.com/r/h3snark/s/1...",
+      "date": "2025-02-16T07:05:48",
+      "rating": null,
+      "reviewer_name": "Classic-Carpet7609",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/Fauxmoi/comments/1iqh43c/comprehensive_list_of_all_of_ethen_kleins_most/"
+    },
+    {
+      "title": "What movie have you watched that made you think \"This is way better than it has any right to be\"",
+      "description": "So, last night I made a joke to my brother that I was gonna get high and watch some foreign lesbian love story. Then I did precisely that - 3 grams of edibles later and I rented \"Portrait of a lady on Fire\"\n\nThe movie had good reviews, and I'm still treating it like a joke at first. It's about 5-10 minutes into the film I realized every assumption I MAY have had about the movie was far, far off. and any notions of it being like a joke turned into a joke themselves.\n\nThe shots of the movie were *...",
+      "date": "2025-02-05T03:23:40",
+      "rating": null,
+      "reviewer_name": "AromaticEssay2676",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/movies/comments/1ihtnsh/what_movie_have_you_watched_that_made_you_think/"
+    },
+    {
+      "title": "Reported a psycho to HR today. Place your bets on what's gonna happen next, ladies!",
+      "description": "**I am not the OOP. The OOP is** u/ohwhereareyoufrom **posting in** r/womenintech\n\n**Thanks to** u/Independent_Half3900 **for suggesting this BORU**\n\n**Ongoing as per OOP**\n\n**5 updates - Long**\n\n[**Original**](https://www.reddit.com/r/womenintech/comments/1kgkluq/reported_a_psycho_to_hr_today_place_your_bets_on/) **- 6th May 2025**\n\n[**Update1**](https://www.reddit.com/r/womenintech/comments/1khax61/reported_psycho_to_hr_day_2_were_you_unsafe/) **- 7th May 2025**\n\n[**Update2**](https://www.redd...",
+      "date": "2025-05-20T10:27:30",
+      "rating": null,
+      "reviewer_name": "SharkEva",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/BORUpdates/comments/1kqwqlh/reported_a_psycho_to_hr_today_place_your_bets_on/"
+    },
+    {
+      "title": "Docs – Open source alternative to Notion or Outline",
+      "description": "Hacker News discussion about Notion. Points: 1952, Comments: 454",
+      "date": "2025-03-16T11:38:52Z",
+      "rating": 195.2,
+      "reviewer_name": "maelito",
+      "source": "Hacker News",
+      "url": "https://github.com/suitenumerique/docs"
+    },
+    {
+      "title": "Notion for everyone",
+      "description": "Hacker News discussion about Notion. Points: 1044, Comments: 454",
+      "date": "2020-05-19T16:29:38Z",
+      "rating": 104.4,
+      "reviewer_name": "FireBeyond",
+      "source": "Hacker News",
+      "url": "https://www.notion.so/personal"
+    },
+    {
+      "title": "Notion – All-in-one workspace for notes, tasks, wikis, and databases",
+      "description": "Hacker News discussion about Notion. Points: 970, Comments: 479",
+      "date": "2019-01-14T17:33:16Z",
+      "rating": 97.0,
+      "reviewer_name": "torvald",
+      "source": "Hacker News",
+      "url": "https://www.notion.so"
+    },
+    {
+      "title": "Focalboard – a self-hosted alternative to Trello, Notion, and Asana",
+      "description": "Hacker News discussion about Notion. Points: 694, Comments: 175",
+      "date": "2021-03-18T02:06:26Z",
+      "rating": 69.4,
+      "reviewer_name": "stanislavb",
+      "source": "Hacker News",
+      "url": "https://www.focalboard.com/"
+    },
+    {
+      "title": "Show HN: I am building an open-source Confluence and Notion alternative",
+      "description": "Hacker News discussion about Notion. Points: 551, Comments: 217",
+      "date": "2024-06-29T17:27:58Z",
+      "rating": 55.1,
+      "reviewer_name": "Pi9h",
+      "source": "Hacker News",
+      "url": "https://github.com/docmost/docmost"
+    }
+  ]
+}

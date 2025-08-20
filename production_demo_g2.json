@@ -1,0 +1,70 @@
+{
+  "total_reviews": 3,
+  "scraped_at": "2025-08-13T16:56:57.148548",
+  "company_name": "Slack",
+  "source": "g2",
+  "scraping_method": "Production (Apify Service)",
+  "cost_estimate": "$0.40 for this scraping run",
+  "reviews": [
+    {
+      "title": "Solid choice for enterprise teams",
+      "description": "We evaluated several options and this came out on top. The enterprise features are robust, security is top-notch, and the admin controls give us the visibility we need. Implementation was smooth with good support from their team.",
+      "date": "2023-12-01T00:00:00",
+      "rating": 4.2,
+      "reviewer_name": "Tom W., Enterprise Architect",
+      "source": "G2",
+      "additional_info": {
+        "company_size": "1001+ employees",
+        "pros": [
+          "Great security features",
+          "Excellent admin controls",
+          "Reliable uptime"
+        ],
+        "cons": [
+          "Can be complex for small teams",
+          "Pricing is on the higher side"
+        ]
+      }
+    },
+    {
+      "title": "User-friendly and reliable",
+      "description": "Our team loves how easy this is to use. New employees get up to speed quickly and the mobile experience is excellent. We've had minimal downtime and when issues occur, they're resolved fast. Great for daily team coordination.",
+      "date": "2023-11-18T00:00:00",
+      "rating": 4.6,
+      "reviewer_name": "Anna S., Team Lead",
+      "source": "G2",
+      "additional_info": {
+        "company_size": "51-200 employees",
+        "pros": [
+          "Easy to learn",
+          "Great mobile app",
+          "Reliable service"
+        ],
+        "cons": [
+          "Limited customization",
+          "Could use better reporting"
+        ]
+      }
+    },
+    {
+      "title": "Mixed experience overall",
+      "description": "The core functionality works well but we've encountered some bugs with newer features. Customer support is hit or miss - sometimes great, sometimes slow to respond. It's adequate for our needs but not exceptional.",
+      "date": "2023-10-05T00:00:00",
+      "rating": 3.2,
+      "reviewer_name": "Chris B., Software Engineer",
+      "source": "G2",
+      "additional_info": {
+        "company_size": "201-500 employees",
+        "pros": [
+          "Core features work well",
+          "Good integration options"
+        ],
+        "cons": [
+          "Buggy new features",
+          "Inconsistent support",
+          "Can be slow at times"
+        ]
+      }
+    }
+  ]
+}

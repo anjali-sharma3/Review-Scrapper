@@ -1,0 +1,46 @@
+{
+  "total_reviews": 5,
+  "scraped_at": "2025-08-13T16:10:16.656771",
+  "reviews": [
+    {
+      "title": "Excellent product for our team",
+      "description": "For the price point, this software offers great value. It has all the features we need and the support team is responsive.",
+      "date": "2023-08-22T00:00:00",
+      "rating": 2.7,
+      "reviewer_name": "Chris B.",
+      "source": "Capterra"
+    },
+    {
+      "title": "Not what we expected",
+      "description": "While the software works, it doesn't quite meet all our expectations. Some features feel incomplete and the learning curve is steep.",
+      "date": "2023-04-05T00:00:00",
+      "rating": 3.3,
+      "reviewer_name": "David K.",
+      "source": "Capterra"
+    },
+    {
+      "title": "Perfect for remote work",
+      "description": "I would definitely recommend this to other teams. It's made our collaboration much more efficient and organized.",
+      "date": "2023-12-02T00:00:00",
+      "rating": 2.5,
+      "reviewer_name": "Lisa P.",
+      "source": "Capterra"
+    },
+    {
+      "title": "Excellent product for our team",
+      "description": "As a remote team, this tool has been essential for keeping everyone connected. The video quality is excellent and file sharing is seamless.",
+      "date": "2023-02-20T00:00:00",
+      "rating": 3.4,
+      "reviewer_name": "David K.",
+      "source": "Capterra"
+    },
+    {
+      "title": "Decent software overall",
+      "description": "Unfortunately, this software didn't work well for our use case. The integration options are limited and it lacks some key features.",
+      "date": "2023-04-23T00:00:00",
+      "rating": 4.3,
+      "reviewer_name": "Chris B.",
+      "source": "Capterra"
+    }
+  ]
+}

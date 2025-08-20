@@ -1,0 +1,83 @@
+{
+  "total_reviews": 8,
+  "scraped_at": "2025-08-13T16:18:00.913707",
+  "product_name": "Figma",
+  "sources_used": [
+    "Reddit",
+    "Hacker News"
+  ],
+  "reviews": [
+    {
+      "title": "Dev jobs are about to get a hard reset and nobody’s ready",
+      "description": "Gotta be dead honest after spending serious time with Claude Code (Opus 4 on Max mode):\n\n1. It’s already doing 100% of the coding. Not assisting. Not helping. Just doing it. And we’re only halfway through the year.\n\n2. The idea of a “Python dev” or “React dev” is outdated. Going forward, I won’t be hiring for languages, I’ll hire devs who can solve problems, no matter the stack. The language barrier is completely gone.\n\n3. We’ve hit the point where asking “Which programming language should I lea...",
+      "date": "2025-06-22T11:02:38",
+      "rating": null,
+      "reviewer_name": "Deep_Tale1585",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/ClaudeAI/comments/1lhgdbd/dev_jobs_are_about_to_get_a_hard_reset_and/"
+    },
+    {
+      "title": "Modern Animated Hero design of a solar company on figma, your review will be appreciated",
+      "description": "Hey there everyone, i recently made this animated hero section design for a solar company completely on figma, it took me some time as i was new to animation. But i tried to give a story touch by showing:\n\n\n\n1. the Animated heading and company logo at first\n\n\n\n2. and then by animating the border of the sun and the sun rays which are pointing directly on the CTA (Sun rays providing the solar energy).\n\n\n\nSo in this way the visitors will get a a feel that this is might good solar company. Also each...",
+      "date": "2025-04-05T22:31:54",
+      "rating": null,
+      "reviewer_name": "Certain-Mountain-438",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/FigmaDesign/comments/1js834k/modern_animated_hero_design_of_a_solar_company_on/"
+    },
+    {
+      "title": "amgiflol: a figma-like layout inspector for web [self promo][peer review][Q&amp;A]",
+      "description": "My motivation in brief for doing this -\n\n1. Make it easy for beginners, designers, or even product and sdet peeps to reason about the layout like you would in a prototyping tool like Figma, or Adobe XD.\n2. For indie devs, make last mile polishing experience more streamlined.\n\nPacked as a browser extenstion and open-sourced.\n\ngithub: [https://github.com/sm17p/amgiflol](https://github.com/sm17p/amgiflol)\n\nAlso, powered by Svelte 🧡...",
+      "date": "2025-07-29T08:08:30",
+      "rating": null,
+      "reviewer_name": "sm17p",
+      "source": "Reddit",
+      "url": "https://reddit.com/r/sveltejs/comments/1mbzxzo/amgiflol_a_figmalike_layout_inspector_for_web/"
+    },
+    {
+      "title": "Adobe to acquire Figma for $20B",
+      "description": "Hacker News discussion about Figma. Points: 2348, Comments: 1246",
+      "date": "2022-09-15T11:32:25Z",
+      "rating": 234.8,
+      "reviewer_name": "caoxuwen",
+      "source": "Hacker News",
+      "url": "https://www.bloomberg.com/news/articles/2022-09-15/adobe-is-said-to-near-deal-to-buy-online-design-startup-figma"
+    },
+    {
+      "title": "Figma and Adobe abandon proposed merger",
+      "description": "Hacker News discussion about Figma. Points: 2202, Comments: 964",
+      "date": "2023-12-18T13:04:34Z",
+      "rating": 220.2,
+      "reviewer_name": "supafastcoder",
+      "source": "Hacker News",
+      "url": "https://www.figma.com/blog/figma-adobe-abandon-proposed-merger/"
+    },
+    {
+      "title": "How Figma's databases team lived to tell the scale",
+      "description": "Hacker News discussion about Figma. Points: 568, Comments: 223",
+      "date": "2024-03-14T17:51:30Z",
+      "rating": 56.8,
+      "reviewer_name": "pinser98",
+      "source": "Hacker News",
+      "url": "https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/"
+    },
+    {
+      "title": "Penpot, Open Source Figma alternative, raises $8M in funding",
+      "description": "Hacker News discussion about Figma. Points: 567, Comments: 160",
+      "date": "2022-09-27T19:49:03Z",
+      "rating": 56.7,
+      "reviewer_name": "simulo",
+      "source": "Hacker News",
+      "url": "https://techcrunch.com/2022/09/27/penpot-inks-8m-as-signups-for-its-open-source-spin-on-figma-jump-5600-after-adobes-20b-acquisition-move/"
+    },
+    {
+      "title": "Making Figma better for developers with Dev Mode",
+      "description": "Hacker News discussion about Figma. Points: 549, Comments: 231",
+      "date": "2023-06-21T16:31:42Z",
+      "rating": 54.9,
+      "reviewer_name": "emilsjolander",
+      "source": "Hacker News",
+      "url": "https://www.figma.com/blog/introducing-dev-mode/"
+    }
+  ]
+}
